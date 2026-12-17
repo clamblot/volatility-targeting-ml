@@ -1,0 +1,7 @@
+numpy
+pandas>=2.2
+yfinance
+matplotlib
+scikit-learn
+jupyter
+ipykernel
